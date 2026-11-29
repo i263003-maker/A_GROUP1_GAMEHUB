@@ -301,6 +301,11 @@
 
     document.getElementById("dataSourceFooter").textContent = `Data source: ${currentSource}`;
 
+    const compareReviewsBtn = document.getElementById("compareReviewsBtn");
+    if (compareReviewsBtn) {
+      compareReviewsBtn.href = `compare-reviews.html?id=${encodeURIComponent(game.id)}`;
+    }
+
     renderWishlistState();
     renderScoreCards(game);
     renderReviewsList();

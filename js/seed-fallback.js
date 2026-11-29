@@ -32,6 +32,32 @@ window.DEFAULT_HUB_DATA = {
         "Late-game difficulty spikes can feel punishing",
         "Occasional frame pacing dips in particle-heavy fights"
       ],
+      criticReviews: [
+        {
+          id: "crit-er-1",
+          outlet: "RatingHub Editorial",
+          author: "Elena Rostova",
+          score: 9.5,
+          platform: "PC",
+          headline: "A landmark expansion that stands shoulder to shoulder with full RPGs",
+          body: "Shadow of the Erdtree packs an astonishingly vertical world, unforgettable legacy dungeons, and some of FromSoftware's boldest boss choreography into a cohesive dark-fantasy journey.",
+          pros: ["Vertical map design", "Inventive boss encounters", "New weapon classes"],
+          cons: ["Punishing late-game damage scaling"],
+          createdAt: "2024-06-18T14:00:00.000Z"
+        },
+        {
+          id: "crit-er-2",
+          outlet: "Critics' Desk",
+          author: "Marcus Sterling",
+          score: 9.0,
+          platform: "PS5",
+          headline: "Relentless challenge matched by breathtaking art direction",
+          body: "Scadutree exploration rewards curiosity at every turn. While occasional frame pacing dips appear in heavy particle phases, the sheer creative scope makes it essential.",
+          pros: ["Art direction", "Exploration payoff"],
+          cons: ["Minor frame dips"],
+          createdAt: "2024-06-20T10:30:00.000Z"
+        }
+      ],
       reviews: [
         {
           id: "rev-er-1",
@@ -84,6 +110,32 @@ window.DEFAULT_HUB_DATA = {
         "Act 3 inventory management gets unwieldy",
         "Steep learning curve for newcomers to D&D rules"
       ],
+      criticReviews: [
+        {
+          id: "crit-bg3-1",
+          outlet: "RatingHub Editorial",
+          author: "Elena Rostova",
+          score: 10.0,
+          platform: "PC",
+          headline: "A generational triumph of reactive storytelling and tactical freedom",
+          body: "Larian's Forgotten Realms epic respects player creativity like almost nothing before it. Every companion arc, dice roll, and spell interaction feels handcrafted.",
+          pros: ["Reactive narrative", "Companion writing", "Tactical combat"],
+          cons: ["Busy Act 3 inventory UI"],
+          createdAt: "2023-08-14T16:00:00.000Z"
+        },
+        {
+          id: "crit-bg3-2",
+          outlet: "Critics' Desk",
+          author: "Marcus Sterling",
+          score: 9.5,
+          platform: "PS5",
+          headline: "Deep D&D role-playing brought cleanly to console and PC alike",
+          body: "Even with complex menus late in the campaign, the breadth of choice, voice acting, and co-op flexibility sets a benchmark for modern CRPGs.",
+          pros: ["Voice performances", "Replayability"],
+          cons: ["Learning curve for D&D newcomers"],
+          createdAt: "2023-09-05T11:20:00.000Z"
+        }
+      ],
       reviews: [
         {
           id: "rev-bg3-1",
@@ -125,6 +177,32 @@ window.DEFAULT_HUB_DATA = {
         "Resource gathering can feel grindy early on",
         "Some Arcana card synergies overshadow others"
       ],
+      criticReviews: [
+        {
+          id: "crit-h2-1",
+          outlet: "RatingHub Editorial",
+          author: "Elena Rostova",
+          score: 9.2,
+          platform: "PC",
+          headline: "Magick-driven combat elevates Supergiant's roguelike formula",
+          body: "Melinoe's Omega moves and dual-route progression give Hades II remarkable depth, backed by lush hand-painted visuals and an electric soundtrack.",
+          pros: ["Omega combat flow", "Dual underworld/surface routes", "Soundtrack"],
+          cons: ["Early resource grind"],
+          createdAt: "2025-09-24T13:00:00.000Z"
+        },
+        {
+          id: "crit-h2-2",
+          outlet: "Critics' Desk",
+          author: "Marcus Sterling",
+          score: 9.0,
+          platform: "Steam Deck",
+          headline: "Crisp handheld performance and endlessly tempting buildcraft",
+          body: "Runs effortlessly on portable hardware while layering fresh strategic choices over one of the tightest action loops in the genre.",
+          pros: ["Build variety", "60fps handheld polish"],
+          cons: ["Uneven Arcana balance"],
+          createdAt: "2025-09-28T09:45:00.000Z"
+        }
+      ],
       reviews: [
         {
           id: "rev-h2-1",
@@ -165,6 +243,32 @@ window.DEFAULT_HUB_DATA = {
       cons: [
         "Relatively brief main campaign",
         "Challenge levels can spike abruptly"
+      ],
+      criticReviews: [
+        {
+          id: "crit-ab-1",
+          outlet: "RatingHub Editorial",
+          author: "Elena Rostova",
+          score: 9.0,
+          platform: "PS5",
+          headline: "Concentrated platforming joy bursting with tactile invention",
+          body: "Team Asobi turns every single planet into a playful showcase of DualSense haptics, crisp jumping, and heartfelt PlayStation history.",
+          pros: ["DualSense creativity", "Zero filler levels", "Charming secrets"],
+          cons: ["Short main runtime"],
+          createdAt: "2024-09-05T12:00:00.000Z"
+        },
+        {
+          id: "crit-ab-2",
+          outlet: "Critics' Desk",
+          author: "Marcus Sterling",
+          score: 9.5,
+          platform: "PS5",
+          headline: "A joyful 3D platformer that surprises right up to the finale",
+          body: "Every power-up feels fresh and responsive, and the optional challenge stages deliver a legitimately thrilling skill test.",
+          pros: ["Tight controls", "Inventive gadgets"],
+          cons: ["Abrupt challenge spikes"],
+          createdAt: "2024-09-07T15:10:00.000Z"
+        }
       ],
       reviews: []
     }
